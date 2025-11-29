@@ -1,0 +1,28 @@
+.footer {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-nav, .footer-social {
+  margin-bottom: 20px;
+}
+
+.footer-nav a, .footer-social a {
+  color: #ffffff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 1px solid white;
+  padding-bottom: 2px;
+}
+
+.footer-nav a:hover, .footer-social a:hover {
+  opacity: 0.7;
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #aaaaaa;
+}

@@ -1,0 +1,72 @@
+/* Skills Section Container */
+.skills {
+  padding: 4rem 1rem;
+  background-color: #1e1e1e;
+  color: #fff;
+  text-align: center;
+}
+
+/* Section Headings */
+.skills h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #707070;
+  display: inline-block;
+  padding-bottom: 0.5rem;
+}
+
+/* Skill Bars Container */
+.skills-container {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: left;
+}
+
+/* Individual Skill */
+.skill {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Skill Name */
+.skill-name {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+/* Skill Bar Background */
+.skill-bar {
+  width: 100%;
+  background-color: #333;
+  height: 1rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+/* Skill Level Fill */
+.skill-level {
+  height: 100%;
+  background-color: #707070;
+  border-radius: 0.5rem;
+  transition: width 0.5s ease-in-out;
+}
+
+/* Cybersecurity Courses List */
+.courses-list {
+  max-width: 700px;
+  margin: 2rem auto 0;
+  text-align: left;
+  list-style: square;
+  padding-left: 1.5rem;
+  color: #fff;
+}
+
+/* Individual Course Item */
+.courses-list li {
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
