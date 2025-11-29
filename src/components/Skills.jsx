@@ -16,7 +16,7 @@ const skills = [
       { name: "React", proficiency: 80 },
       { name: "Node.js", proficiency: 75 },
       { name: "Express.js", proficiency: 70 },
-      { name: "Mongodb", proficiency: 65 },
+      { name: "MongoDB", proficiency: 65 },
       { name: "Git", proficiency: 85 },
     ],
   },
@@ -37,15 +37,20 @@ const skills = [
   },
 ];
 
-const cybersecurityCourses = [
-  "Introduction to Cybersecurity",
-  "Cyber Threat Management",
-  "Ethical Hacking Essentials"
+const cybersecurityCertifications = [
+  {
+    category: "Cisco Certifications",
+    items: [
+      { name: "Introduction to Cybersecurity" },
+      { name: "Cyber Threat Management" },
+      { name: "Ethical Hacking Essentials" },
+    ],
+  },
 ];
 
 const Skills = () => (
   <section className="skills" id="skills">
-    <h2>Skills & Cybersecurity Courses</h2>
+    <h2>Skills & Cybersecurity Certifications</h2>
 
     <div className="skills-container">
       {skills.map((group) => (
@@ -66,11 +71,18 @@ const Skills = () => (
       ))}
     </div>
 
-    <ul className="courses-list">
-      {cybersecurityCourses.map((course, idx) => (
-        <li key={idx}>{course} (Completed with Certification, Cisco Networking Academy)</li>
-      ))}
-    </ul>
+    {cybersecurityCertifications.map((certGroup) => (
+      <div key={certGroup.category} className="certifications">
+        <h3>{certGroup.category}</h3>
+        <ul className="certifications-list">
+          {certGroup.items.map((cert, idx) => (
+            <li key={idx}>
+              {cert.name} (Completed with Certification, Cisco Networking Academy)
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
   </section>
 );
 
