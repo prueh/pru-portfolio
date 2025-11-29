@@ -12,8 +12,7 @@ export default function Footer() {
       </div>
       <div className="footer-social">
         <a href="https://github.com/prueh" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="#" target="_blank" rel="noopener noreferrer">Twitter</a>
+        <a href="https://www.linkedin.com/in/prudence-nthenya" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
       <p className="footer-copy">© 2025 Prudence Nthenya. All Rights Reserved.</p>
     </footer>

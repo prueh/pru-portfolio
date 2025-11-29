@@ -39,10 +39,7 @@ const skills = [
 
 const cybersecurityCourses = [
   "Introduction to Cybersecurity",
-  "Networking Basics",
-  "Cybersecurity Essentials",
-  "IT Essentials",
-  "Networking Security",
+  "Cyber Threat Management",
   "Ethical Hacking Essentials"
 ];
 

@@ -10,7 +10,7 @@ const projects = [
     image: recipeFinder,
     description:
       "A user-friendly app to discover recipes based on available ingredients, with step-by-step cooking instructions and nutritional info.",
-    github: "https://github.com/prueh/recipe-finder",
+    github: "https://github.com/prueh/recipe-finder-app",
     tech: "React, Css",
     live: "#",
     
