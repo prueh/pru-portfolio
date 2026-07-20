@@ -1,6 +1,6 @@
 import React from "react";
-import resume from "../assets/resume (3).pdf";
-import myPhoto from "../assets/my-photo.png"; 
+import resume from "../assets/resume.pdf";
+import myPhoto from "../assets/my-photo.png";
 import "./Hero.css";
 
 const Hero = () => {
@@ -10,9 +10,11 @@ const Hero = () => {
         <div className="hero-content">
           <img src={myPhoto} alt="Prudence Nthenya" className="hero-photo" />
           <h1>I'm Prudence Nthenya</h1>
-          <p>Developer & Aspiring Security Analyst</p>
+          <p>Aspiring SOC Analyst | Cybersecurity Learner</p>
           <p>
-            I love creating meaningful digital solutions and exploring the world of cybersecurity. When I'm not coding, you'll find me reading, travelling, or discovering new tools and tech.
+            Cybersecurity is where my curiosity actually lives - investigating,
+            detecting, and responding to threats. Home SOC lab, detection
+            engineering, and hands-on security tooling.
           </p>
           <div className="hero-buttons">
             <a href={resume} className="btn primary-btn" target="_blank" rel="noopener noreferrer">
@@ -24,7 +26,7 @@ const Hero = () => {
           </div>
           <div className="social-icons">
             <a href="https://github.com/prueh" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://linkedin.com/in/Prudence Nthenya" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/prudence-nthenya" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
         </div>
       </div>

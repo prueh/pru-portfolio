@@ -3,6 +3,16 @@ import "./Skills.css";
 
 const skills = [
   {
+    category: "Security Tools",
+    items: [
+      { name: "Wazuh (SIEM)", proficiency: 80 },
+      { name: "Splunk", proficiency: 70 },
+      { name: "pfSense", proficiency: 75 },
+      { name: "Autopsy / FTK Imager", proficiency: 70 },
+      { name: "MITRE ATT&CK mapping", proficiency: 75 },
+    ],
+  },
+  {
     category: "Programming Languages",
     items: [
       { name: "Python", proficiency: 85 },
@@ -15,35 +25,25 @@ const skills = [
     items: [
       { name: "React", proficiency: 80 },
       { name: "Node.js", proficiency: 75 },
-      { name: "Express.js", proficiency: 70 },
-      { name: "MongoDB", proficiency: 65 },
       { name: "Git", proficiency: 85 },
-    ],
-  },
-  {
-    category: "Core Competencies",
-    items: [
-      { name: "REST APIs", proficiency: 80 },
-      { name: "UI/UX Design", proficiency: 70 },
-      { name: "CRUD Operations", proficiency: 85 },
-      { name: "Responsive Design", proficiency: 90 },
     ],
   },
   {
     category: "Learning Now",
     items: [
-      { name: "Advanced JavaScript", proficiency: 70 },
+      { name: "SC-200 exam prep", proficiency: 60 },
     ],
   },
 ];
 
 const cybersecurityCertifications = [
   {
-    category: "Cisco Certifications",
+    category: "Certifications",
     items: [
-      { name: "Introduction to Cybersecurity" },
-      { name: "Cyber Threat Management" },
-      { name: "Ethical Hacking Essentials" },
+      { name: "HCIA-Security V4.0", issuer: "Huawei ICT Academy", status: "Completed" },
+      { name: "Cloud and Network Security", issuer: "CyberShujaa (Serianu) - Distinction", status: "Completed" },
+      { name: "SOC Analyst Program (incl. DFIR module)", issuer: "Cyberster", status: "Completed" },
+      { name: "SC-200: Microsoft Security Operations Analyst", issuer: "Microsoft", status: "Scheduled - Sept 6, 2026" },
     ],
   },
 ];
@@ -62,7 +62,7 @@ const Skills = () => (
               <div className="skill-bar">
                 <div
                   className="skill-level"
-                  style={{ width: `${item.proficiency}%` }}
+                  style={{ width: '${item.proficiency}%' }}
                 ></div>
               </div>
             </div>
@@ -77,7 +77,7 @@ const Skills = () => (
         <ul className="certifications-list">
           {certGroup.items.map((cert, idx) => (
             <li key={idx}>
-              {cert.name} (Completed with Certification, Cisco Networking Academy)
+              <strong>{cert.name}</strong> - {cert.issuer} ({cert.status})
             </li>
           ))}
         </ul>
@@ -87,3 +87,4 @@ const Skills = () => (
 );
 
 export default Skills;
+ 

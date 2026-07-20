@@ -7,13 +7,19 @@ const About = () => {
       <div className="about-content">
         <h2>About Me</h2>
         <p>
-          I'm Prudence Nthenya, a developer passionate about creating software that solves real-world problems delivering meaningful impact.
-          I'm also an aspiring security analyst with a passion for cybersecurity creating secure digital environments.
+          I'm Prudence Nthenya. Cybersecurity is where my curiosity actually lives - investigating,
+          detecting, and responding to threats. I hold a BSc in Mathematics and
+          Computer Science, and I'm currently working toward the SC-200
+          (Microsoft Security Operations Analyst) certification.
         </p>
         <p>
-          My interests include web development, mobile apps, cybersecurity, and exploring new technologies.
-          my interest drives me to learn continously about network security and improving my coding skills.
-          I thrive in collaborative environments and enjoy learning from every experience.
+          To build hands-on skill, I set up a home SOC lab running Wazuh, Splunk,
+          and pfSense across Windows, Kali Linux, and pfSense VMs. I write up every
+          exercise the way I'd want a real SOC ticket documented - mapped to MITRE
+          ATT&CK, reported against NIST SP 800-61. I've authored a custom Wazuh
+          detection rule for an insider-threat scenario, run disk forensics
+          investigations with Autopsy, and built a Python vulnerability assessment
+          tool that automates CVE lookups and OWASP-aligned checks end to end.
         </p>
       </div>
     </section>
