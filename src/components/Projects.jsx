@@ -13,6 +13,12 @@ const projects = [
     tech: "Python, NVD API, VirusTotal API, OWASP Top 10, SMTP automation",
   },
   {
+    title: "M365 Identity Breach Detection - Product Testing",
+    description:
+      "Simulated account compromise scenarios across a Microsoft 365 tenant for a paid client engagement, delivering structured technical feedback on identity breach detection.",
+    tech: "Microsoft 365, Identity threat simulation, Security testing",
+  },
+  {
     title: "Custom Wazuh Detection Rule - Insider Threat Simulation",
     description:
       "Authored a custom Wazuh rule (Rule ID 100002) mapped to MITRE ATT&CK T1027 (Obfuscated Files or Information) to detect an insider-threat simulation scenario, then wrote a full incident response report against the NIST SP 800-61 lifecycle covering detection, containment, and lessons learned.",

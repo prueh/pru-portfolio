@@ -7,7 +7,7 @@ const About = () => {
       <div className="about-content">
         <h2>About Me</h2>
         <p>
-          I'm Prudence Nthenya. Cybersecurity is where my curiosity actually lives - investigating,
+          Cybersecurity is where my curiosity actually lives - investigating,
           detecting, and responding to threats. I hold a BSc in Mathematics and
           Computer Science, and I'm currently working toward the SC-200
           (Microsoft Security Operations Analyst) certification.
